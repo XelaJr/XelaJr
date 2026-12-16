@@ -56,29 +56,66 @@ I'm also fascinated by the intersection of **AI and security**: how machine lear
 
 ---
 
-## 🔧 Tech Stack
+<h2>🔧 Tech Stack &amp; Interests</h2>
 
-<div align="center">
+<h3 align="center">Tools I use</h3>
 
-### Languages
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,java,c,cpp,cs,js,html,css&perline=8" />
-  </a>
+  <img src="assets/stack/core-1.svg" width="300" alt="Docker, Linux, Python, Go">
+  <img src="assets/stack/core-2.svg" width="300" alt="GitHub Actions, SonarQube, vLLM, NVIDIA">
 </p>
 
-### Frameworks & Runtime
+<h3 align="center">On my radar · Cloud Native</h3>
+
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,nodejs&perline=8" />
-  </a>
+  <img src="assets/stack/cloud-1.svg" width="300" alt="Kubernetes, Helm, Terraform, Argo CD">
+  <img src="assets/stack/cloud-2.svg" width="300" alt="Ansible, Prometheus, Grafana, AWS">
 </p>
 
-### Tools & Platforms
+<h3 align="center">AI Coding Tools</h3>
+
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,linux,bash,docker,vscode&perline=8" />
-  </a>
+  <img src="assets/stack/coding-1.svg" width="300" alt="T3 Code, Claude Code, Codex, Antigravity">
 </p>
 
-</div>
+<p align="center"><em>More tools I use or want to explore</em></p>
+
+<details>
+<summary><strong>AI &amp; Automation</strong></summary>
+
+<p align="center">
+  <img src="assets/stack/ai-1.svg" width="300" alt="Qwen, n8n, Playwright, PyTorch">
+  <img src="assets/stack/ai-2.svg" width="300" alt="Hugging Face, LangGraph, Ollama, MCP">
+</p>
+
+</details>
+
+<details>
+<summary><strong>Cybersecurity</strong></summary>
+
+<p align="center">
+  <img src="assets/stack/security-1.svg" width="300" alt="OWASP, OpenSSL, Kali Linux, Burp Suite">
+  <img src="assets/stack/security-2.svg" width="300" alt="Wireshark, Vault, Elastic, Cloudflare">
+</p>
+
+</details>
+
+<details>
+<summary><strong>Languages &amp; Backend</strong></summary>
+
+<p align="center">
+  <img src="assets/stack/code-1.svg" width="300" alt="Java, Bash, TypeScript, C++">
+  <img src="assets/stack/code-2.svg" width="300" alt="Rust, FastAPI, PostgreSQL, Redis">
+</p>
+
+</details>
+
+<details>
+<summary><strong>Systems &amp; Homelab</strong></summary>
+
+<p align="center">
+  <img src="assets/stack/systems-1.svg" width="300" alt="Raspberry Pi, Ubuntu, Git, Proxmox">
+  <img src="assets/stack/systems-2.svg" width="300" alt="NGINX, Tailscale, Arch Linux, Podman">
+</p>
+
+</details>
